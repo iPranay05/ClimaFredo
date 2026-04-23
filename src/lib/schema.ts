@@ -9,10 +9,10 @@ export const localBusinessSchema = {
   telephone: '+919821340883',
   address: {
     '@type': 'PostalAddress',
-    streetAddress: 'Gala 15, Bharat Compound, Near Krishna Complex, Village Kalyan',
+    streetAddress: 'Shop No 5, Prayag Colony, Kailash Nagar, Katemanivali, Hanuman Nagar, Thane',
     addressLocality: 'Kalyan',
     addressRegion: 'Maharashtra',
-    postalCode: '421302',
+    postalCode: '421306',
     addressCountry: 'IN',
   },
   geo: {

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { Barlow_Condensed, DM_Sans, Space_Mono } from 'next/font/google';
 import './globals.css';
-import { localBusinessSchema, productSchemas } from '@/lib/schema';
+import { localBusinessSchema, productSchemas } from '../lib/schema';
 
 const barlowCondensed = Barlow_Condensed({
   subsets: ['latin'],
